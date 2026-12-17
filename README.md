@@ -40,4 +40,4 @@ Aggregation (SUM, AVG, COUNT, GROUP BY), filtering (WHERE, HAVING, ORDER BY, LIM
 - Player stats were collected from CricTracker, Business Standard and myKhel; match data comes from a Kaggle IPL matches dataset (2008–2026).
 
 ## Author
-[Your name] · [LinkedIn profile] · [email]
+ARPAN BANERJEE · https://www.linkedin.com/in/arpanbanerjee36/ · abbanerjee4@gmail.com

@@ -1,0 +1,7 @@
+file,contents,source
+2025_Batsmen.csv,"2025 batting, top 20",CricTracker IPL 2025 most runs
+2026_Batsmen.csv,"2026 batting, top 16",Business Standard IPL 2026 Orange/Purple Cap list
+2025_Bowlers.csv,"2025 bowling, top 10","myKhel IPL 2025 most wickets (June 3, 2025)"
+2026_Bowlers.csv,"2026 bowling, top 17",Business Standard IPL 2026 Orange/Purple Cap list
+matches_2025_2026.csv,"148 matches, 2025 and 2026",Your file IPL_Matches_Data_2008_2026.csv (extra columns derived)
+summary_*.csv,"Toss, chase and venue summaries",Calculated from matches_2025_2026.csv
